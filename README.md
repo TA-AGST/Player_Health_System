@@ -2,8 +2,6 @@
 
 A Unity (URP) health system with a HUD, built as a small practice project.
 
-> **Note:** Logic build mein AI ki help li gayi hai.
-
 ## Features
 - Three bars: **HP**, **EP** (energy) and **SP** (shield) with smooth fill animation.
 - **Helmet and Vest** armor with 3 levels. Armor reduces damage and loses durability.
